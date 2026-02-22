@@ -1,0 +1,10 @@
+transformers
+datasets
+peft
+accelerate
+bitsandbytes
+evaluate
+rouge_score
+nltk
+gradio
+torch
